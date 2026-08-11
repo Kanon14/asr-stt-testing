@@ -1,0 +1,10 @@
+[project]
+name = "asr-stt-testing"
+version = "0.1.0"
+description = "Local Qwen3-ASR 0.6B setup and audio transcription tests"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel",
+    "jupyterlab",
+    "qwen-asr",
+]

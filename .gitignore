@@ -203,6 +203,17 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+# Local uv/cache/model artifacts
+.uv-cache/
+models/
+audio/
+outputs/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+
 # Ruff stuff:
 .ruff_cache/
 
