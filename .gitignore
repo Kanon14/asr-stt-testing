@@ -207,6 +207,7 @@ tempCodeRunnerFile.py
 .uv-cache/
 models/
 audio/
+video/
 outputs/
 *.wav
 *.mp3
